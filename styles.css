@@ -1,0 +1,31 @@
+    .box{ 
+       background: rgba(49, 19, 19, 1);
+       padding: 10px;
+       color: white;
+       text-align: center;
+       width: 300px;
+       margin-left: 38%;
+
+    }
+
+
+    body {
+        background-color: rgba(42, 93, 90, 1);
+    }
+
+
+    .otasi {
+        box-sizing: border-box;
+border: 10px solid rgba(255, 6, 6, 1);
+background: rgba(0, 0, 0, 1);
+padding: 15px;
+width: 500px;
+margin-left: 33%;
+margin-top: 25px;
+
+    }
+
+    p {
+        background-color: rgba(31, 232, 183, 1);
+        padding: 10px;
+    }
